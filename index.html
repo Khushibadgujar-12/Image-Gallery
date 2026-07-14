@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Gallery</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Image Gallery</h1>
+
+<button onclick="showCategory('all')">All</button>
+<button onclick="showCategory('mountain')">Mountain</button>
+<button onclick="showCategory('beach')">Beach</button>
+<button onclick="showCategory('animal')">Animal</button>
+<button onclick="showCategory('sunset')">Sunset</button>
+<button onclick="showCategory('lion')">Lion</button>
+
+
+<div class="gallery">
+
+<img class="mountain" src="image/image1.jpeg" onclick="openLightbox(0)">
+<img class="beach" src="image/image2.jpeg" onclick="openLightbox(1)">
+<img class="nature" src="image/image3.jpeg" onclick="openLightbox(2)">
+<img class="animal" src="image/image4.jpeg" onclick="openLightbox(3)">
+<img class="sunset" src="image/image5.jpeg" onclick="openLightbox(4)">
+<img class="lion" src="image/image6.jpeg" onclick="openLightbox(5)">
+
+</div>
+
+<div id="lightbox">
+ 
+<span class="close" onclick="closeLightbox()">×</span>
+
+<button onclick="prevImage()">❮</button>
+
+<img id="lightbox-img">
+
+<button onclick="nextImage()">❯</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
